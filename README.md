@@ -88,3 +88,26 @@ app.js       UI interactions, CSV export, optional MQTT bridge
 ## License
 
 No license has been specified yet. Add a `LICENSE` file if you want to define reuse terms.
+
+## Project structure
+
+```text
+.
+├── index.html                         # Dashboard page
+├── styles.css                         # Responsive dashboard styling
+├── app.js                             # Dashboard interactions and MQTT bridge
+├── README.md                          # Project documentation
+└── screenshots/
+    ├── dashboard-overview.png         # Dashboard overview
+    └── dashboard-stations-and-alerts.png # Trends, stations, and alerts
+```
+
+## Dashboard screenshots
+
+### Overview
+
+![Airwatch dashboard overview](screenshots/dashboard-overview.png)
+
+### Trends, stations, and alerts
+
+![Airwatch pollutant trends, monitoring stations, and alerts](screenshots/dashboard-stations-and-alerts.png)
